@@ -1,0 +1,82 @@
+recipe_id,recipe_name,meal_type,diet,calories,ingredients,prep_minutes,cuisine
+R001,Poha,Breakfast,Vegan,300,poha:80:g;peanut:20:g;onion:50:g,10,Indian
+R002,Vegetable Upma,Breakfast,Vegan,350,rava:80:g;carrot:40:g;onion:40:g,18,Indian
+R003,Idli Sambar,Breakfast,Vegan,400,idli batter:200:g;toor dal:30:g;tomato:50:g,26,Indian
+R004,Curd Poha,Breakfast,Veg,320,poha:70:g;curd:100:g;cucumber:40:g,34,Indian
+R005,Paneer Paratha,Breakfast,Veg,370,wheat flour:80:g;paneer:60:g;ghee:5:g,42,Indian
+R006,Masala Oats with Milk,Breakfast,Veg,420,oats:60:g;milk:200:ml;carrot:30:g,10,Indian
+R007,Egg Bhurji Toast,Breakfast,Non-veg,340,egg:2:pcs;bread:2:pcs;onion:40:g,18,Indian
+R008,Chicken Paratha,Breakfast,Non-veg,390,wheat flour:80:g;chicken:80:g;onion:30:g,26,Indian
+R009,Masala Omelette,Breakfast,Non-veg,440,egg:3:pcs;onion:40:g;tomato:40:g,34,Indian
+R010,Chana Masala Rice,Lunch,Vegan,480,chickpea:80:g;rice:80:g;tomato:80:g,19,Indian
+R011,Rajma Rice,Lunch,Vegan,530,rajma:80:g;rice:80:g;onion:60:g,27,Indian
+R012,Sambar Rice,Lunch,Vegan,580,rice:90:g;toor dal:50:g;carrot:50:g,35,Indian
+R013,Curd Rice,Lunch,Veg,500,rice:80:g;curd:150:g;cucumber:50:g,43,Indian
+R014,Palak Paneer Roti,Lunch,Veg,550,spinach:150:g;paneer:100:g;wheat flour:80:g,11,Indian
+R015,Veg Pulao Raita,Lunch,Veg,600,rice:90:g;peas:50:g;curd:100:g,19,Indian
+R016,Chicken Curry Rice,Lunch,Non-veg,520,chicken:150:g;rice:80:g;tomato:80:g,27,Indian
+R017,Fish Curry Rice,Lunch,Non-veg,570,fish:150:g;rice:80:g;coconut milk:80:ml,35,Indian
+R018,Egg Curry Roti,Lunch,Non-veg,620,egg:2:pcs;wheat flour:80:g;onion:60:g,43,Indian
+R019,Dal Roti,Dinner,Vegan,420,toor dal:60:g;wheat flour:80:g;tomato:50:g,28,Indian
+R020,Vegetable Khichdi,Dinner,Vegan,470,rice:60:g;moong dal:40:g;carrot:50:g,36,Indian
+R021,Aloo Gobi Roti,Dinner,Vegan,520,potato:100:g;cauliflower:150:g;wheat flour:80:g,44,Indian
+R022,Paneer Bhurji Roti,Dinner,Veg,440,paneer:100:g;wheat flour:70:g;capsicum:50:g,12,Indian
+R023,Dal Makhani Rice,Dinner,Veg,490,urad dal:60:g;butter:10:g;rice:70:g,20,Indian
+R024,Kadhi Rice,Dinner,Veg,540,curd:150:g;besan:30:g;rice:70:g,28,Indian
+R025,Pepper Chicken Roti,Dinner,Non-veg,460,chicken:150:g;wheat flour:70:g;onion:60:g,36,Indian
+R026,Tandoori Fish Salad,Dinner,Non-veg,510,fish:150:g;curd:30:g;cucumber:80:g,44,Indian
+R027,Keema Peas Roti,Dinner,Non-veg,560,mutton:100:g;peas:60:g;wheat flour:70:g,12,Indian
+R028,Mediterranean Fruit Oat Bowl,Breakfast,Vegan,300,oats:60:g;banana:1:pcs;soy milk:200:ml;lemon:1:pcs,37,Mediterranean
+R029,Mediterranean Avocado Toast,Breakfast,Vegan,350,bread:2:pcs;avocado:1:pcs;tomato:50:g;lemon:1:pcs,45,Mediterranean
+R030,Mediterranean Chia Pudding,Breakfast,Vegan,400,chia seed:30:g;coconut milk:150:ml;mango:80:g;lemon:1:pcs,13,Mediterranean
+R031,Mediterranean Yogurt Parfait,Breakfast,Veg,320,yogurt:150:g;oats:40:g;banana:1:pcs;lemon:1:pcs,21,Mediterranean
+R032,Mediterranean Cheese Sandwich,Breakfast,Veg,370,bread:2:pcs;cheese:40:g;tomato:50:g;lemon:1:pcs,29,Mediterranean
+R033,Mediterranean Berry Smoothie,Breakfast,Veg,420,milk:250:ml;berries:100:g;oats:30:g;lemon:1:pcs,37,Mediterranean
+R034,Mediterranean Scrambled Eggs,Breakfast,Non-veg,340,egg:3:pcs;bread:1:pcs;spinach:40:g;lemon:1:pcs,45,Mediterranean
+R035,Mediterranean Chicken Sandwich,Breakfast,Non-veg,390,bread:2:pcs;chicken:80:g;lettuce:30:g;lemon:1:pcs,13,Mediterranean
+R036,Mediterranean Tuna Toast,Breakfast,Non-veg,440,bread:2:pcs;tuna:80:g;cucumber:40:g;lemon:1:pcs,21,Mediterranean
+R037,Mediterranean Chickpea Salad,Lunch,Vegan,480,chickpea:120:g;cucumber:80:g;olive oil:10:ml;lemon:1:pcs,46,Mediterranean
+R038,Mediterranean Tofu Rice Bowl,Lunch,Vegan,530,tofu:120:g;rice:80:g;carrot:60:g;lemon:1:pcs,14,Mediterranean
+R039,Mediterranean Lentil Soup,Lunch,Vegan,580,lentil:80:g;carrot:60:g;bread:2:pcs;lemon:1:pcs,22,Mediterranean
+R040,Mediterranean Cheese Veg Pasta,Lunch,Veg,500,pasta:90:g;cheese:30:g;capsicum:80:g;lemon:1:pcs,30,Mediterranean
+R041,Mediterranean Greek Salad Pita,Lunch,Veg,550,feta cheese:60:g;cucumber:100:g;pita:1:pcs;lemon:1:pcs,38,Mediterranean
+R042,Mediterranean Paneer Noodles,Lunch,Veg,600,noodles:80:g;paneer:80:g;cabbage:80:g;lemon:1:pcs,46,Mediterranean
+R043,Mediterranean Chicken Rice Bowl,Lunch,Non-veg,520,chicken:150:g;rice:80:g;broccoli:80:g;lemon:1:pcs,14,Mediterranean
+R044,Mediterranean Tuna Pasta,Lunch,Non-veg,570,tuna:100:g;pasta:90:g;tomato:80:g;lemon:1:pcs,22,Mediterranean
+R045,Mediterranean Egg Fried Rice,Lunch,Non-veg,620,egg:2:pcs;rice:90:g;peas:50:g;lemon:1:pcs,30,Mediterranean
+R046,Mediterranean Vegetable Stir Fry,Dinner,Vegan,420,broccoli:100:g;tofu:100:g;rice:60:g;lemon:1:pcs,15,Mediterranean
+R047,Mediterranean Tomato Basil Pasta,Dinner,Vegan,470,pasta:80:g;tomato:150:g;olive oil:10:ml;lemon:1:pcs,23,Mediterranean
+R048,Mediterranean Bean Vegetable Stew,Dinner,Vegan,520,beans:80:g;potato:100:g;carrot:60:g;lemon:1:pcs,31,Mediterranean
+R049,Mediterranean Mushroom Risotto,Dinner,Veg,440,rice:80:g;mushroom:100:g;butter:10:g;lemon:1:pcs,39,Mediterranean
+R050,Mediterranean Spinach Cheese Wrap,Dinner,Veg,490,tortilla:1:pcs;spinach:80:g;cheese:40:g;lemon:1:pcs,47,Mediterranean
+R051,Mediterranean Veg Cream Soup,Dinner,Veg,540,cream:40:ml;carrot:100:g;bread:2:pcs;lemon:1:pcs,15,Mediterranean
+R052,Mediterranean Grilled Chicken Veg,Dinner,Non-veg,460,chicken:180:g;broccoli:100:g;olive oil:10:ml;lemon:1:pcs,23,Mediterranean
+R053,Mediterranean Baked Fish Potato,Dinner,Non-veg,510,fish:150:g;potato:150:g;olive oil:8:ml;lemon:1:pcs,31,Mediterranean
+R054,Mediterranean Prawn Noodles,Dinner,Non-veg,560,prawn:120:g;noodles:70:g;cabbage:60:g;lemon:1:pcs,39,Mediterranean
+R055,Asian-style Fruit Oat Bowl,Breakfast,Vegan,300,oats:60:g;banana:1:pcs;soy milk:200:ml;soy sauce:10:ml,24,Asian
+R056,Asian-style Avocado Toast,Breakfast,Vegan,350,bread:2:pcs;avocado:1:pcs;tomato:50:g;soy sauce:10:ml,32,Asian
+R057,Asian-style Chia Pudding,Breakfast,Vegan,400,chia seed:30:g;coconut milk:150:ml;mango:80:g;soy sauce:10:ml,40,Asian
+R058,Asian-style Yogurt Parfait,Breakfast,Veg,320,yogurt:150:g;oats:40:g;banana:1:pcs;soy sauce:10:ml,48,Asian
+R059,Asian-style Cheese Sandwich,Breakfast,Veg,370,bread:2:pcs;cheese:40:g;tomato:50:g;soy sauce:10:ml,16,Asian
+R060,Asian-style Berry Smoothie,Breakfast,Veg,420,milk:250:ml;berries:100:g;oats:30:g;soy sauce:10:ml,24,Asian
+R061,Asian-style Scrambled Eggs,Breakfast,Non-veg,340,egg:3:pcs;bread:1:pcs;spinach:40:g;soy sauce:10:ml,32,Asian
+R062,Asian-style Chicken Sandwich,Breakfast,Non-veg,390,bread:2:pcs;chicken:80:g;lettuce:30:g;soy sauce:10:ml,40,Asian
+R063,Asian-style Tuna Toast,Breakfast,Non-veg,440,bread:2:pcs;tuna:80:g;cucumber:40:g;soy sauce:10:ml,48,Asian
+R064,Asian-style Chickpea Salad,Lunch,Vegan,480,chickpea:120:g;cucumber:80:g;olive oil:10:ml;soy sauce:10:ml,33,Asian
+R065,Asian-style Tofu Rice Bowl,Lunch,Vegan,530,tofu:120:g;rice:80:g;carrot:60:g;soy sauce:10:ml,41,Asian
+R066,Asian-style Lentil Soup,Lunch,Vegan,580,lentil:80:g;carrot:60:g;bread:2:pcs;soy sauce:10:ml,49,Asian
+R067,Asian-style Cheese Veg Pasta,Lunch,Veg,500,pasta:90:g;cheese:30:g;capsicum:80:g;soy sauce:10:ml,17,Asian
+R068,Asian-style Greek Salad Pita,Lunch,Veg,550,feta cheese:60:g;cucumber:100:g;pita:1:pcs;soy sauce:10:ml,25,Asian
+R069,Asian-style Paneer Noodles,Lunch,Veg,600,noodles:80:g;paneer:80:g;cabbage:80:g;soy sauce:10:ml,33,Asian
+R070,Asian-style Chicken Rice Bowl,Lunch,Non-veg,520,chicken:150:g;rice:80:g;broccoli:80:g;soy sauce:10:ml,41,Asian
+R071,Asian-style Tuna Pasta,Lunch,Non-veg,570,tuna:100:g;pasta:90:g;tomato:80:g;soy sauce:10:ml,49,Asian
+R072,Asian-style Egg Fried Rice,Lunch,Non-veg,620,egg:2:pcs;rice:90:g;peas:50:g;soy sauce:10:ml,17,Asian
+R073,Asian-style Vegetable Stir Fry,Dinner,Vegan,420,broccoli:100:g;tofu:100:g;rice:60:g;soy sauce:10:ml,42,Asian
+R074,Asian-style Tomato Basil Pasta,Dinner,Vegan,470,pasta:80:g;tomato:150:g;olive oil:10:ml;soy sauce:10:ml,10,Asian
+R075,Asian-style Bean Vegetable Stew,Dinner,Vegan,520,beans:80:g;potato:100:g;carrot:60:g;soy sauce:10:ml,18,Asian
+R076,Asian-style Mushroom Risotto,Dinner,Veg,440,rice:80:g;mushroom:100:g;butter:10:g;soy sauce:10:ml,26,Asian
+R077,Asian-style Spinach Cheese Wrap,Dinner,Veg,490,tortilla:1:pcs;spinach:80:g;cheese:40:g;soy sauce:10:ml,34,Asian
+R078,Asian-style Veg Cream Soup,Dinner,Veg,540,cream:40:ml;carrot:100:g;bread:2:pcs;soy sauce:10:ml,42,Asian
+R079,Asian-style Grilled Chicken Veg,Dinner,Non-veg,460,chicken:180:g;broccoli:100:g;olive oil:10:ml;soy sauce:10:ml,10,Asian
+R080,Asian-style Baked Fish Potato,Dinner,Non-veg,510,fish:150:g;potato:150:g;olive oil:8:ml;soy sauce:10:ml,18,Asian
+R081,Asian-style Prawn Noodles,Dinner,Non-veg,560,prawn:120:g;noodles:70:g;cabbage:60:g;soy sauce:10:ml,26,Asian

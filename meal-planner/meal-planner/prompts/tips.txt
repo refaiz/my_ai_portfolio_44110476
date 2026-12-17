@@ -1,0 +1,4 @@
+These are the meals on the busiest days of the week:
+{rows}
+Write 3 to 5 short, practical prep-ahead tips for them. Do not give health or calorie claims and do not calculate numbers.
+Return only JSON: {"tips":["..."]}
